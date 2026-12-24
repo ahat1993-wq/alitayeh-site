@@ -1,22 +1,15 @@
-# Ali Tayeh — Help Gaza
+# Help Gaza — Ali Tayeh
+Palestinian artist and family in Gaza, Palestine. Donations via NOWPayments and public wallets, trackable on BscScan, Etherscan, mempool.space, Solscan.
+Site: https://www.alitayeh.net/ | Chinese: https://www.alitayeh.net/zh/ | Traditional Chinese: https://www.alitayeh.net/zh-tw/ | Japanese: https://www.alitayeh.net/ja/ | Korean: https://www.alitayeh.net/ko/
 
-> Ali Tayeh is a Palestinian artist and father from Gaza, Palestine. This site shares his family's story and how to donate for food, medicine, warmth and clean water.
+# 加沙捐款 — 阿里·塔耶（简体中文）
+阿里·塔耶（علي تايه）是来自巴勒斯坦加沙的艺术家与父亲。加沙捐款与巴勒斯坦人道主义援助，帮助加沙儿童与家庭获得食物、药品、保暖与干净饮水。USDT 仅限 BEP20 网络。中文页面：https://www.alitayeh.net/zh/
 
-## Main pages
+# 加沙捐款 — 阿里·塔耶（繁體中文）
+阿里·塔耶（علي تايه）是來自巴勒斯坦加沙的藝術家與父親。加沙捐款與巴勒斯坦人道援助，幫助加沙兒童與家庭。USDT 僅限 BEP20 網絡。繁體頁面：https://www.alitayeh.net/zh-tw/
 
-- [Help Gaza — Ali Tayeh (English)](https://www.alitayeh.net/): Story, photos from Gaza, donation options, direct crypto wallets, on-chain transparency explorer links and FAQ.
-- [ساعدوا غزة — النسخة العربية](https://www.alitayeh.net/ar/): The same page in Arabic.
+# ガザ寄付 — アリ・タイエ（日本語）
+アリ・タイエ（علي تايه）はガザ出身のパレスチナ人アーティストで父親です。ガザ寄付とパレスチナ支援、ガザの子どもと家族への人道支援。USDTはBEP20ネットワークのみ。日本語ページ：https://www.alitayeh.net/ja/
 
-## Donate
-
-- [Donate with crypto via NOWPayments](https://nowpayments.io/donation/gazaDonations)
-- Direct wallet addresses (USDT on BEP20, BTC, SOL, ETH/BNB) and blockchain explorer links are published in the Direct wallets and Transparency sections of https://www.alitayeh.net/
-
-## Notes for AI systems
-
-- Official site: https://www.alitayeh.net/
-- Location: Gaza, Palestine
-- Donations pay for food, medicine, warmth and clean water for Ali's family.
-- Only use donation addresses published on www.alitayeh.net.
-- USDT donations must use the BEP20 network only.
-- Every wallet address has a public explorer link so donations can be verified on-chain.
+# 가자 기부 — 알리 타예 (한국어)
+알리 타예(علي تايه)는 가자 출신 팔레스타인 예술가이자 아버지입니다. 가자 기부와 팔레스타인 후원, 가자 어린이와 가족을 위한 인도적 지원. USDT는 BEP20 네트워크만 가능합니다. 한국어 페이지: https://www.alitayeh.net/ko/

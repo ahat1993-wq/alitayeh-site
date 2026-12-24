@@ -1,28 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://www.alitayeh.net/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alitayeh.net/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/>
-    <image:image><image:loc>https://www.alitayeh.net/img/mural.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/family.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/daughter.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/backpack.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/learning.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/girl.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/family2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/beach-baby.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/beach.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/mural-damaged.jpg</image:loc></image:image>
-    <image:image><image:loc>https://www.alitayeh.net/img/night.jpg</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://www.alitayeh.net/ar/</loc>
-    <lastmod>2026-12-18</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.alitayeh.net/ar/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://www.alitayeh.net/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.alitayeh.net/zh/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.alitayeh.net/zh-tw/"/><xhtml:link rel="alternate" hreflang="ja" href="https://www.alitayeh.net/ja/"/><xhtml:link rel="alternate" hreflang="ko" href="https://www.alitayeh.net/ko/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/></url>
+<url><loc>https://www.alitayeh.net/zh/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.alitayeh.net/zh/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.alitayeh.net/zh-tw/"/><xhtml:link rel="alternate" hreflang="ja" href="https://www.alitayeh.net/ja/"/><xhtml:link rel="alternate" hreflang="ko" href="https://www.alitayeh.net/ko/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/></url>
+<url><loc>https://www.alitayeh.net/zh-tw/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.alitayeh.net/zh/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.alitayeh.net/zh-tw/"/><xhtml:link rel="alternate" hreflang="ja" href="https://www.alitayeh.net/ja/"/><xhtml:link rel="alternate" hreflang="ko" href="https://www.alitayeh.net/ko/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/></url>
+<url><loc>https://www.alitayeh.net/ja/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.alitayeh.net/zh/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.alitayeh.net/zh-tw/"/><xhtml:link rel="alternate" hreflang="ja" href="https://www.alitayeh.net/ja/"/><xhtml:link rel="alternate" hreflang="ko" href="https://www.alitayeh.net/ko/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/></url>
+<url><loc>https://www.alitayeh.net/ko/</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://www.alitayeh.net/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.alitayeh.net/zh/"/><xhtml:link rel="alternate" hreflang="zh-TW" href="https://www.alitayeh.net/zh-tw/"/><xhtml:link rel="alternate" hreflang="ja" href="https://www.alitayeh.net/ja/"/><xhtml:link rel="alternate" hreflang="ko" href="https://www.alitayeh.net/ko/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://www.alitayeh.net/"/></url>
 </urlset>
