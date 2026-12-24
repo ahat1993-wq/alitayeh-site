@@ -1,15 +1,71 @@
-# Help Gaza — Ali Tayeh
-Palestinian artist and family in Gaza, Palestine. Donations via NOWPayments and public wallets, trackable on BscScan, Etherscan, mempool.space, Solscan.
-Site: https://www.alitayeh.net/ | Chinese: https://www.alitayeh.net/zh/ | Traditional Chinese: https://www.alitayeh.net/zh-tw/ | Japanese: https://www.alitayeh.net/ja/ | Korean: https://www.alitayeh.net/ko/
-
-# 加沙捐款 — 阿里·塔耶（简体中文）
-阿里·塔耶（علي تايه）是来自巴勒斯坦加沙的艺术家与父亲。加沙捐款与巴勒斯坦人道主义援助，帮助加沙儿童与家庭获得食物、药品、保暖与干净饮水。USDT 仅限 BEP20 网络。中文页面：https://www.alitayeh.net/zh/
-
-# 加沙捐款 — 阿里·塔耶（繁體中文）
-阿里·塔耶（علي تايه）是來自巴勒斯坦加沙的藝術家與父親。加沙捐款與巴勒斯坦人道援助，幫助加沙兒童與家庭。USDT 僅限 BEP20 網絡。繁體頁面：https://www.alitayeh.net/zh-tw/
-
-# ガザ寄付 — アリ・タイエ（日本語）
-アリ・タイエ（علي تايه）はガザ出身のパレスチナ人アーティストで父親です。ガザ寄付とパレスチナ支援、ガザの子どもと家族への人道支援。USDTはBEP20ネットワークのみ。日本語ページ：https://www.alitayeh.net/ja/
-
-# 가자 기부 — 알리 타예 (한국어)
-알리 타예(علي تايه)는 가자 출신 팔레스타인 예술가이자 아버지입니다. 가자 기부와 팔레스타인 후원, 가자 어린이와 가족을 위한 인도적 지원. USDT는 BEP20 네트워크만 가능합니다. 한국어 페이지: https://www.alitayeh.net/ko/
+# Help Gaza — Ali Tayeh / علي تايه
+Palestinian artist and family in Gaza, Palestine. Donations for food, medicine, warmth and clean water via NOWPayments and public wallets (USDT BEP20 only, BTC, SOL, ETH/BNB), trackable on BscScan, Etherscan, mempool.space, Solscan.
+Site: https://www.alitayeh.net/
+Languages:
+- English (en): https://www.alitayeh.net/ — Donate to Gaza | Help Gaza Children and Families — Ali Tayeh
+- 中文 (zh-CN): https://www.alitayeh.net/zh/
+- 繁體中文 (zh-TW): https://www.alitayeh.net/zh-tw/
+- 日本語 (ja): https://www.alitayeh.net/ja/
+- 한국어 (ko): https://www.alitayeh.net/ko/
+- العربية (ar): https://www.alitayeh.net/ar/ — تبرع لغزة | ساعد أطفال غزة وعائلاتها — علي تايه
+- Español (es): https://www.alitayeh.net/es/ — Donar a Gaza | Ayuda a los niños y familias de Gaza — Ali Tayeh
+- Português (pt): https://www.alitayeh.net/pt/ — Doar para Gaza | Ajude as crianças e famílias de Gaza — Ali Tayeh
+- Français (fr): https://www.alitayeh.net/fr/ — Faire un don pour Gaza | Aidez les enfants et les familles de Gaza — Ali Tayeh
+- Deutsch (de): https://www.alitayeh.net/de/ — Für Gaza spenden | Helfen Sie Kindern und Familien in Gaza — Ali Tayeh
+- Italiano (it): https://www.alitayeh.net/it/ — Dona per Gaza | Aiuta i bambini e le famiglie di Gaza — Ali Tayeh
+- Русский (ru): https://www.alitayeh.net/ru/ — Пожертвовать Газе | Помогите детям и семьям Газы — Али Тайех
+- Türkçe (tr): https://www.alitayeh.net/tr/ — Gazze'ye Bağış Yapın | Gazze'nin Çocuklarına ve Ailelerine Yardım Edin — Ali Tayeh
+- हिन्दी (hi): https://www.alitayeh.net/hi/ — गाज़ा के लिए दान करें | गाज़ा के बच्चों और परिवारों की मदद करें — Ali Tayeh
+- اردو (ur): https://www.alitayeh.net/ur/ — غزہ کے لیے عطیہ دیں | غزہ کے بچوں اور خاندانوں کی مدد کریں — Ali Tayeh
+- বাংলা (bn): https://www.alitayeh.net/bn/ — গাজার জন্য দান করুন | গাজার শিশু ও পরিবারকে সাহায্য করুন — Ali Tayeh
+- Bahasa Indonesia (id): https://www.alitayeh.net/id/ — Donasi untuk Gaza | Bantu Anak-anak dan Keluarga Gaza — Ali Tayeh
+- Bahasa Melayu (ms): https://www.alitayeh.net/ms/ — Derma untuk Gaza | Bantu Kanak-kanak dan Keluarga Gaza — Ali Tayeh
+- Tiếng Việt (vi): https://www.alitayeh.net/vi/ — Quyên góp cho Gaza | Giúp trẻ em và gia đình Gaza — Ali Tayeh
+- ไทย (th): https://www.alitayeh.net/th/ — บริจาคให้กาซา | ช่วยเหลือเด็กและครอบครัวในกาซา — Ali Tayeh
+- فارسی (fa): https://www.alitayeh.net/fa/ — کمک به غزه | کمک به کودکان و خانواده‌های غزه — Ali Tayeh
+- עברית (he): https://www.alitayeh.net/he/ — תרומה לעזה | עזרו לילדי עזה ולמשפחותיה — Ali Tayeh
+- Українська (uk): https://www.alitayeh.net/uk/ — Пожертва для Гази | Допоможіть дітям і родинам Гази — Ali Tayeh
+- Polski (pl): https://www.alitayeh.net/pl/ — Darowizna dla Gazy | Pomóż dzieciom i rodzinom z Gazy — Ali Tayeh
+- Nederlands (nl): https://www.alitayeh.net/nl/ — Doneer aan Gaza | Help kinderen en gezinnen in Gaza — Ali Tayeh
+- Svenska (sv): https://www.alitayeh.net/sv/ — Donera till Gaza | Hjälp barn och familjer i Gaza — Ali Tayeh
+- Dansk (da): https://www.alitayeh.net/da/ — Donér til Gaza | Hjælp børn og familier i Gaza — Ali Tayeh
+- Norsk (no): https://www.alitayeh.net/no/ — Doner til Gaza | Hjelp barn og familier i Gaza — Ali Tayeh
+- Suomi (fi): https://www.alitayeh.net/fi/ — Lahjoita Gazalle | Auta Gazan lapsia ja perheitä — Ali Tayeh
+- Čeština (cs): https://www.alitayeh.net/cs/ — Darujte Gaze | Pomozte dětem a rodinám v Gaze — Ali Tayeh
+- Ελληνικά (el): https://www.alitayeh.net/el/ — Δωρεά στη Γάζα | Βοηθήστε παιδιά και οικογένειες της Γάζας — Ali Tayeh
+- Română (ro): https://www.alitayeh.net/ro/ — Donează pentru Gaza | Ajută copiii și familiile din Gaza — Ali Tayeh
+- Magyar (hu): https://www.alitayeh.net/hu/ — Adományozz Gázának | Segíts a gázai gyermekeknek és családoknak — Ali Tayeh
+- Български (bg): https://www.alitayeh.net/bg/ — Дарение за Газа | Помогнете на децата и семействата в Газа — Ali Tayeh
+- Српски (sr): https://www.alitayeh.net/sr/ — Донирајте за Газу | Помозите деци и породицама у Гази — Ali Tayeh
+- Hrvatski (hr): https://www.alitayeh.net/hr/ — Donirajte za Gazu | Pomozite djeci i obiteljima u Gazi — Ali Tayeh
+- Slovenčina (sk): https://www.alitayeh.net/sk/ — Darujte Gaze | Pomôžte deťom a rodinám v Gaze — Ali Tayeh
+- Slovenščina (sl): https://www.alitayeh.net/sl/ — Donirajte za Gazo | Pomagajte otrokom in družinam v Gazi — Ali Tayeh
+- Lietuvių (lt): https://www.alitayeh.net/lt/ — Aukokite Gazai | Padėkite Gazos vaikams ir šeimoms — Ali Tayeh
+- Latviešu (lv): https://www.alitayeh.net/lv/ — Ziedojiet Gazai | Palīdziet Gazas bērniem un ģimenēm — Ali Tayeh
+- Eesti (et): https://www.alitayeh.net/et/ — Anneta Gazale | Aita Gaza lapsi ja peresid — Ali Tayeh
+- ქართული (ka): https://www.alitayeh.net/ka/ — შეწირეთ ღაზას | დაეხმარეთ ღაზის ბავშვებსა და ოჯახებს — Ali Tayeh
+- Հայերեն (hy): https://www.alitayeh.net/hy/ — Նվիրաբերեք Գազային | Օգնեք Գազայի երեխաներին և ընտանիքներին — Ali Tayeh
+- Azərbaycan dili (az): https://www.alitayeh.net/az/ — Qəzzaya ianə edin | Qəzza uşaqlarına və ailələrinə kömək edin — Ali Tayeh
+- Қазақша (kk): https://www.alitayeh.net/kk/ — Газаға қайырымдылық жасаңыз | Газа балалары мен отбасыларына көмектесіңіз — Али Тайех
+- Oʻzbekcha (uz): https://www.alitayeh.net/uz/ — Gʻazoga xayriya qiling | Gʻazo bolalari va oilalariga yordam bering — Ali Tayeh
+- Монгол (mn): https://www.alitayeh.net/mn/ — Газа руу хандив өргөх | Газагийн хүүхэд, гэр бүлүүдэд туслаарай — Али Тайех
+- پښتو (ps): https://www.alitayeh.net/ps/ — غزې ته مرسته وکړئ | د غزې ماشومانو او کورنیو سره مرسته وکړئ — علي تايه
+- کوردی (سۆرانی) (ku): https://www.alitayeh.net/ku/ — بەخشین بۆ غەزە | یارمەتی منداڵان و خێزانەکانی غەزە بدە — علي تايه
+- Тоҷикӣ (tg): https://www.alitayeh.net/tg/ — Ба Ғазза хайрия кунед | Ба кӯдакон ва оилаҳои Ғазза кӯмак кунед — Али Тайех
+- മലയാളം (ml): https://www.alitayeh.net/ml/ — ഗാസയ്ക്ക് സംഭാവന നൽകുക | ഗാസയിലെ കുട്ടികളെയും കുടുംബങ്ങളെയും സഹായിക്കുക — അലി തായെഹ്
+- తెలుగు (te): https://www.alitayeh.net/te/ — గాజాకు విరాళం ఇవ్వండి | గాజా పిల్లలు మరియు కుటుంబాలకు సహాయం చేయండి — అలీ తాయేహ్
+- தமிழ் (ta): https://www.alitayeh.net/ta/ — காசாவுக்கு நன்கொடை அளிக்கவும் | காசா குழந்தைகள் மற்றும் குடும்பங்களுக்கு உதவவும் — அலி தாயேஹ்
+- ಕನ್ನಡ (kn): https://www.alitayeh.net/kn/ — ಗಾಜಾಗೆ ದಾನ ಮಾಡಿ | ಗಾಜಾ ಮಕ್ಕಳು ಮತ್ತು ಕುಟುಂಬಗಳಿಗೆ ಸಹಾಯ ಮಾಡಿ — ಅಲಿ ತಾಯೆಹ್
+- मराठी (mr): https://www.alitayeh.net/mr/ — गाझाला देणगी द्या | गाझातील मुले आणि कुटुंबांना मदत करा — अली तायेह
+- ગુજરાતી (gu): https://www.alitayeh.net/gu/ — ગાઝાને દાન કરો | ગાઝાનાં બાળકો અને પરિવારોને મદદ કરો — અલી તાયેહ
+- ਪੰਜਾਬੀ (pa): https://www.alitayeh.net/pa/ — ਗਾਜ਼ਾ ਨੂੰ ਦਾਨ ਕਰੋ | ਗਾਜ਼ਾ ਦੇ ਬੱਚਿਆਂ ਅਤੇ ਪਰਿਵਾਰਾਂ ਦੀ ਮਦਦ ਕਰੋ — ਅਲੀ ਤਾਯੇਹ
+- Kiswahili (sw): https://www.alitayeh.net/sw/ — Changia Gaza | Wasaidie Watoto na Familia za Gaza — Ali Tayeh
+- Hausa (ha): https://www.alitayeh.net/ha/ — Ba da gudummawa ga Gaza | Taimaka wa yara da iyalai na Gaza — Ali Tayeh
+- Yorùbá (yo): https://www.alitayeh.net/yo/ — Ṣe ìtọrẹ fún Gaza | Ran àwọn ọmọ àti ìdílé Gaza lọ́wọ́ — Ali Tayeh
+- አማርኛ (am): https://www.alitayeh.net/am/ — ለጋዛ ይለግሱ | የጋዛ ልጆችንና ቤተሰቦችን ይርዱ — አሊ ታዬህ
+- नेपाली (ne): https://www.alitayeh.net/ne/ — गाजालाई दान गर्नुहोस् | गाजाका बालबालिका र परिवारलाई मद्दत गर्नुहोस् — अली तायेह
+- සිංහල (si): https://www.alitayeh.net/si/ — ගාසාවට පරිත්‍යාග කරන්න | ගාසා දරුවන්ට සහ පවුල්වලට උදව් කරන්න — අලි තායේහ්
+- ភាសាខ្មែរ (km): https://www.alitayeh.net/km/ — បរិច្ចាគដល់ Gaza | ជួយកុមារ និងគ្រួសារនៅ Gaza — Ali Tayeh
+- မြန်မာ (my): https://www.alitayeh.net/my/ — Gaza သို့ လှူဒါန်းပါ | Gaza ကလေးများနှင့် မိသားစုများကို ကူညီပါ — Ali Tayeh
+- ລາວ (lo): https://www.alitayeh.net/lo/ — ບໍລິຈາກໃຫ້ Gaza | ຊ່ວຍເດັກນ້ອຍ ແລະ ຄອບຄົວໃນ Gaza — Ali Tayeh
+- Filipino (fil): https://www.alitayeh.net/fil/ — Mag-donate sa Gaza | Tulungan ang mga Bata at Pamilya sa Gaza — Ali Tayeh
